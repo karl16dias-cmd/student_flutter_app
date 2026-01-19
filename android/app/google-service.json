@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "874764416852",
+    "project_id": "exam-prep2-668d8",
+    "storage_bucket": "exam-prep2-668d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:874764416852:android:ac38a8c7f6d7ee84057ac1",
+        "android_client_info": {
+          "package_name": "com.example.student_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "874764416852-k78ja3p7dl9hcjk4vke670h905fre9m8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR4PHbit9wrIt41HRfMJTuQKwxg-yC-_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "874764416852-k78ja3p7dl9hcjk4vke670h905fre9m8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
